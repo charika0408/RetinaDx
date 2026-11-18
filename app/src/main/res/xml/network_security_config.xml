@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Allows plain HTTP (cleartext) only to the emulator's loopback alias,
+    for talking to a local FastAPI backend during development.
+    Remove the domain-config block (or point it at your real host with HTTPS)
+    before shipping outside a hackathon/dev environment.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
+</network-security-config>

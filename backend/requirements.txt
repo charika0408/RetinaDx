@@ -1,0 +1,8 @@
+fastapi==0.141.1
+uvicorn[standard]==0.52.4
+python-multipart==0.0.32
+opencv-python-headless==4.13.0.92
+numpy==2.4.4
+scikit-image==0.26.0
+pillow==12.1.1
+pydantic-settings==2.15.0
